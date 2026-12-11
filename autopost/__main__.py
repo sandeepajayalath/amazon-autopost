@@ -37,6 +37,10 @@ def prepare(cfg, dry_run=False):
         print("::notice::No platform keys are set yet, so nothing is posted. Add them as repository secrets (see README).")
         gh_output("has_post", "false")
         return None
+    if not dry_run and cfg.get("tracking_id", "yourtag-20") in ("", "yourtag-20"):
+        print("::notice::tracking_id in config.json is still the placeholder, so nothing is posted. Set your Amazon Associates tracking ID first.")
+        gh_output("has_post", "false")
+        return None
     queue, posted = load(QUEUE, []), load(POSTED, [])
     done = {p["asin"] for p in posted}
     pending = [q for q in queue if q.get("asin") not in done]
