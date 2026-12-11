@@ -66,7 +66,7 @@ Requirement: a Pinterest **business** account with a board.
 2. Go to **Actions → Daily affiliate post → Run workflow**. "Dry run" is ticked by default, so the log shows the exact posts without publishing anything.
 3. Run it again with Dry run unticked to post for real.
 
-After that, it posts automatically every day at 14:00 UTC. To change the time, or post more often, edit `cron` in `.github/workflows/post.yml`.
+After that, it posts automatically every day at 17:00 UTC (12 pm US Eastern). To change the time, or post more often, edit `cron` in `.github/workflows/post.yml`.
 
 ## 5. Weekly automatic refill
 

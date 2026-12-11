@@ -2,7 +2,7 @@ name: Daily affiliate post
 
 on:
   schedule:
-    - cron: "0 14 * * *"   # every day 14:00 UTC (19:30 in Sri Lanka). Add more lines for more posts.
+    - cron: "0 17 * * *"   # every day 17:00 UTC = 12 pm US Eastern / 9 am Pacific (22:30 in Sri Lanka). Add more lines for more posts.
   workflow_dispatch:
     inputs:
       dry_run:
