@@ -67,6 +67,35 @@ def post_facebook(message, link, cfg):
     return data.get("id")
 
 
+def check(cfg):
+    """Read-only test of each configured platform. Posts nothing."""
+    results = {}
+    if configured("facebook"):
+        try:
+            d = _call("GET", _graph(cfg, env("FB_PAGE_ID")), "Facebook Page",
+                      params={"fields": "name", "access_token": env("FB_PAGE_TOKEN")})
+            results["facebook"] = f"OK: Page '{d.get('name')}'"
+        except Exception as e:
+            results["facebook"] = f"FAILED: {e}"
+    if configured("instagram"):
+        try:
+            d = _call("GET", _graph(cfg, env("IG_USER_ID")), "Instagram account",
+                      params={"fields": "username", "access_token": env("FB_PAGE_TOKEN")})
+            results["instagram"] = f"OK: @{d.get('username')}"
+        except Exception as e:
+            results["instagram"] = f"FAILED: {e}"
+    if configured("pinterest"):
+        try:
+            d = _call("GET", f"https://api.pinterest.com/v5/boards/{env('PINTEREST_BOARD_ID')}",
+                      "Pinterest board", headers={"Authorization": f"Bearer {_pinterest_token()}"})
+            results["pinterest"] = f"OK: board '{d.get('name')}'"
+        except Exception as e:
+            results["pinterest"] = f"FAILED: {e}"
+    for name in REQUIRED:
+        results.setdefault(name, "not set up yet")
+    return results
+
+
 # ---------- Instagram (Business/Creator account linked to the Page) ----------
 
 def post_instagram(caption, image_url, cfg):

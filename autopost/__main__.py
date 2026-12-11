@@ -139,6 +139,11 @@ def main():
         return 0
     if cmd == "publish":
         return publish(cfg, dry_run)
+    if cmd == "check":
+        results = platforms.check(cfg)
+        for name, res in results.items():
+            print(f"{'::error::' if res.startswith('FAILED') else ''}{name}: {res}")
+        return 1 if any(r.startswith("FAILED") for r in results.values()) else 0
     if cmd == "preview":
         return publish(cfg, True) if prepare(cfg, True) else 0
     print(__doc__)
