@@ -1,0 +1,25 @@
+{
+  "tracking_id": "yourtag-20",
+  "marketplace": "www.amazon.com",
+  "niche": "Home, Tech & Seasonal Finds",
+  "brand_name": "Your Brand",
+  "brand_handle": "@yourhandle",
+  "disclosure": "#ad · As an Amazon Associate I earn from qualifying purchases.",
+  "colors": {
+    "background": "#1F3A5F",
+    "accent": "#F4B942",
+    "text": "#FFFFFF"
+  },
+  "default_hashtags": [
+    "amazonfinds",
+    "amazonmusthaves",
+    "founditonamazon"
+  ],
+  "low_queue_warning": 5,
+  "graph_api_version": "v23.0",
+  "categories": [
+    "Home & Kitchen",
+    "Tech Gadgets",
+    "Seasonal Trending"
+  ]
+}

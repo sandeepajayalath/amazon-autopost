@@ -1,0 +1,14 @@
+[
+  {
+    "asin": "B0XXXXXXXX",
+    "category": "Home & Kitchen",
+    "title": "Short product name (under 60 characters)",
+    "hook": "One-line reason someone would want it",
+    "description": "Two or three sentences about what it does and who it's for. No prices: they change and Amazon's rules forbid stale prices.",
+    "hashtags": [
+      "kitchengadgets",
+      "homeorganization"
+    ],
+    "image": ""
+  }
+]
