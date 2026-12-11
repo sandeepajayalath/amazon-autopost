@@ -32,7 +32,11 @@ def gh_output(key, value):
             f.write(f"{key}={value}\n")
 
 
-def prepare(cfg):
+def prepare(cfg, dry_run=False):
+    if not dry_run and not any(platforms.configured(n) for n in platforms.REQUIRED):
+        print("::notice::No platform keys are set yet, so nothing is posted. Add them as repository secrets (see README).")
+        gh_output("has_post", "false")
+        return None
     queue, posted = load(QUEUE, []), load(POSTED, [])
     done = {p["asin"] for p in posted}
     pending = [q for q in queue if q.get("asin") not in done]
@@ -131,12 +135,12 @@ def main():
     cfg = load(ROOT / "config.json", None)
     dry_run = os.environ.get("DRY_RUN") == "1"
     if cmd == "prepare":
-        prepare(cfg)
+        prepare(cfg, dry_run)
         return 0
     if cmd == "publish":
         return publish(cfg, dry_run)
     if cmd == "preview":
-        return publish(cfg, True) if prepare(cfg) else 0
+        return publish(cfg, True) if prepare(cfg, True) else 0
     print(__doc__)
     return 2
 
