@@ -1,20 +1,15 @@
 [
   {
-    "asin": "B0F5JY9F1T",
-    "category": "Seasonal Trending",
-    "title": "Mini Hot Chocolate Bomb Holiday Gift Set",
-    "hook": "Drop one in hot milk and watch it melt into cocoa",
-    "description": "A set of mini hot chocolate bombs in a holiday gift box. An easy stocking stuffer or a cozy treat for winter nights.",
-    "hashtags": ["stockingstuffers", "hotchocolatebombs", "holidaygifts"],
-    "image": ""
-  },
-  {
     "asin": "B087QZVQJX",
     "category": "Tech Gadgets",
     "title": "Anker 8-in-1 USB-C Hub",
     "hook": "One USB-C port becomes a full desk setup",
     "description": "Adds HDMI, USB-A, card readers and more to a laptop with only USB-C ports. Small enough to live in a laptop bag.",
-    "hashtags": ["techgadgets", "desksetup", "laptopaccessories"],
+    "hashtags": [
+      "techgadgets",
+      "desksetup",
+      "laptopaccessories"
+    ],
     "image": ""
   },
   {
@@ -23,7 +18,11 @@
     "title": "Amazon Basics Enameled Cast Iron Dutch Oven",
     "hook": "The one pot for soups, stews and fresh bread",
     "description": "Enameled cast iron that goes from stovetop to oven. Made for slow braises, chili and crusty homemade bread.",
-    "hashtags": ["dutchoven", "kitchenessentials", "homecooking"],
+    "hashtags": [
+      "dutchoven",
+      "kitchenessentials",
+      "homecooking"
+    ],
     "image": ""
   },
   {
@@ -32,7 +31,11 @@
     "title": "GODONLIF Candle Warmer Lamp",
     "hook": "All the candle scent, none of the flame",
     "description": "A lamp that melts your jar candle from the top so the fragrance fills the room without lighting a wick. A cozy pick for winter evenings.",
-    "hashtags": ["candlewarmer", "cozyhome", "giftideas"],
+    "hashtags": [
+      "candlewarmer",
+      "cozyhome",
+      "giftideas"
+    ],
     "image": ""
   },
   {
@@ -41,7 +44,11 @@
     "title": "Logitech M240 Silent Bluetooth Mouse",
     "hook": "Quiet clicks for shared offices and late nights",
     "description": "A compact Bluetooth mouse with silent clicks. Pairs with laptops, tablets and desktops without a receiver.",
-    "hashtags": ["workfromhome", "techessentials", "logitech"],
+    "hashtags": [
+      "workfromhome",
+      "techessentials",
+      "logitech"
+    ],
     "image": ""
   },
   {
@@ -50,7 +57,11 @@
     "title": "Smeg 2-Slice Retro Toaster",
     "hook": "The toaster that doubles as kitchen decor",
     "description": "Smeg's 50s-style 2-slice toaster. A countertop statement piece and a favorite gift for new homes.",
-    "hashtags": ["retrokitchen", "smeg", "kitchendecor"],
+    "hashtags": [
+      "retrokitchen",
+      "smeg",
+      "kitchendecor"
+    ],
     "image": ""
   },
   {
@@ -59,7 +70,11 @@
     "title": "Hatch Restore 3 Sunrise Alarm",
     "hook": "Wake up to light instead of a jarring alarm",
     "description": "A bedside sunrise alarm and sound machine with wind-down routines. A thoughtful gift for anyone who hates dark winter mornings.",
-    "hashtags": ["sleepbetter", "sunrisealarm", "bedroomgadgets"],
+    "hashtags": [
+      "sleepbetter",
+      "sunrisealarm",
+      "bedroomgadgets"
+    ],
     "image": ""
   },
   {
@@ -68,7 +83,11 @@
     "title": "Glocusent Clip-On LED Reading Light",
     "hook": "Read in bed without waking anyone up",
     "description": "A small rechargeable light that clips onto your book. Perfect for long winter nights and a popular stocking stuffer for readers.",
-    "hashtags": ["booklovers", "readinglight", "stockingstuffers"],
+    "hashtags": [
+      "booklovers",
+      "readinglight",
+      "stockingstuffers"
+    ],
     "image": ""
   },
   {
@@ -77,7 +96,11 @@
     "title": "Ninja Slushi Frozen Drink Maker",
     "hook": "Slushies and frozen drinks at home",
     "description": "Ninja's frozen drink machine for slushies, frozen coffees and mocktails. A fun party centerpiece.",
-    "hashtags": ["ninjaslushi", "kitchengadgets", "partyideas"],
+    "hashtags": [
+      "ninjaslushi",
+      "kitchengadgets",
+      "partyideas"
+    ],
     "image": ""
   },
   {
@@ -86,7 +109,11 @@
     "title": "TOZO T6 Wireless Earbuds",
     "hook": "Budget earbuds with a big fan base",
     "description": "True wireless earbuds with a compact charging case. A popular low-cost pick for the gym, commute and calls.",
-    "hashtags": ["wirelessearbuds", "budgettech", "gymessentials"],
+    "hashtags": [
+      "wirelessearbuds",
+      "budgettech",
+      "gymessentials"
+    ],
     "image": ""
   },
   {
@@ -95,7 +122,11 @@
     "title": "LEGO Botanicals Orchid",
     "hook": "Flowers that never need watering",
     "description": "A buildable LEGO orchid that looks great on a shelf or desk. A relaxing build and a gift adults actually enjoy.",
-    "hashtags": ["legobotanicals", "giftsforher", "adultlego"],
+    "hashtags": [
+      "legobotanicals",
+      "giftsforher",
+      "adultlego"
+    ],
     "image": ""
   },
   {
@@ -104,7 +135,11 @@
     "title": "Breville Bambino Espresso Machine",
     "hook": "Cafe-style lattes from a compact machine",
     "description": "A small-footprint espresso machine with a steam wand for milk drinks. Built for coffee lovers with limited counter space.",
-    "hashtags": ["espresso", "homebarista", "coffeelover"],
+    "hashtags": [
+      "espresso",
+      "homebarista",
+      "coffeelover"
+    ],
     "image": ""
   },
   {
@@ -113,7 +148,11 @@
     "title": "Fanttik Cordless Electric Screwdriver",
     "hook": "Flat-pack furniture without the sore wrist",
     "description": "A compact rechargeable screwdriver with interchangeable bits. Handy for furniture assembly, electronics and quick fixes.",
-    "hashtags": ["toolgadgets", "diyhome", "giftsforhim"],
+    "hashtags": [
+      "toolgadgets",
+      "diyhome",
+      "giftsforhim"
+    ],
     "image": ""
   },
   {
@@ -122,7 +161,11 @@
     "title": "Hydro Flask Insulated Coffee Mug",
     "hook": "Coffee that stays hot through your morning",
     "description": "An insulated stainless steel mug with a handle and lid. Keeps drinks hot at your desk or on the go.",
-    "hashtags": ["hydroflask", "coffeemug", "dailyessentials"],
+    "hashtags": [
+      "hydroflask",
+      "coffeemug",
+      "dailyessentials"
+    ],
     "image": ""
   }
 ]
