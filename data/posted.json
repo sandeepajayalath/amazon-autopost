@@ -64,5 +64,16 @@
       "facebook": "1506841285847805_122111662791568717",
       "instagram": "18020181893969037"
     }
+  },
+  {
+    "asin": "B0DLLSCVZW",
+    "title": "Hatch Restore 3 Sunrise Alarm",
+    "hook": "Wake up to light instead of a jarring alarm",
+    "link": "https://www.amazon.com/dp/B0DLLSCVZW?tag=647426-20",
+    "posted_at": "2026-12-16T23:21:43+00:00",
+    "results": {
+      "facebook": "1506841285847805_122111957187568717",
+      "instagram": "FAILED: Instagram publish: HTTP 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"The media is not ready to be published. Please wait a moment.\",\"error_user_title\":\"Cannot publish\",\"fbtrace_id\":\"AZayjQ5a02m"
+    }
   }
 ]
