@@ -75,5 +75,16 @@
       "facebook": "1506841285847805_122111957187568717",
       "instagram": "FAILED: Instagram publish: HTTP 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"The media is not ready to be published. Please wait a moment.\",\"error_user_title\":\"Cannot publish\",\"fbtrace_id\":\"AZayjQ5a02m"
     }
+  },
+  {
+    "asin": "B0F1G1X8MK",
+    "title": "Glocusent Clip-On LED Reading Light",
+    "hook": "Read in bed without waking anyone up",
+    "link": "https://www.amazon.com/dp/B0F1G1X8MK?tag=647426-20",
+    "posted_at": "2026-12-17T20:59:25+00:00",
+    "results": {
+      "facebook": "1506841285847805_122112352203568717",
+      "instagram": "17907213846673437"
+    }
   }
 ]
