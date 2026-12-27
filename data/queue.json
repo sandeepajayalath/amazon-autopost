@@ -180,5 +180,96 @@
       "movienight"
     ],
     "image": ""
+  },
+  {
+    "asin": "B0C2C9NHZW",
+    "category": "Seasonal Trending",
+    "title": "Levoit Top Fill Humidifier, 2.5L",
+    "hook": "A little moisture for dry winter air",
+    "description": "A cool mist humidifier with a 2.5-liter tank that fills from the top. It has auto shut-off for when the water runs out.",
+    "hashtags": [
+      "humidifier",
+      "winteressentials",
+      "bedroomfinds"
+    ],
+    "image": ""
+  },
+  {
+    "asin": "B00006JSUA",
+    "category": "Home & Kitchen",
+    "title": "Lodge 10.25\" Cast Iron Skillet",
+    "hook": "One pan from stovetop to oven",
+    "description": "A pre-seasoned cast iron skillet that works on the stove or in the oven. Good for searing, frying and baking cornbread.",
+    "hashtags": [
+      "castiron",
+      "kitchenessentials",
+      "homecooking"
+    ],
+    "image": ""
+  },
+  {
+    "asin": "B07B8W2KHZ",
+    "category": "Tech Gadgets",
+    "title": "Kasa Smart Plug, 2 Pack",
+    "hook": "Turn lamps on without getting up",
+    "description": "Plug-in Wi-Fi outlets you control from a phone app or with Alexa or Google Assistant. No hub needed; works on 2.4GHz Wi-Fi.",
+    "hashtags": [
+      "smarthome",
+      "smartplug",
+      "techgadgets"
+    ],
+    "image": ""
+  },
+  {
+    "asin": "B0D66JSTX8",
+    "category": "Seasonal Trending",
+    "title": "Bedsure Heated Throw Blanket, 50x60",
+    "hook": "The coziest seat in the house this winter",
+    "description": "An electric throw with a shaggy sherpa texture. It has 6 heat levels and 4 timer settings.",
+    "hashtags": [
+      "heatedblanket",
+      "cozyhome",
+      "winteressentials"
+    ],
+    "image": ""
+  },
+  {
+    "asin": "B00004OCKR",
+    "category": "Home & Kitchen",
+    "title": "OXO Good Grips Salad Spinner",
+    "hook": "Crisp, dry greens with one hand",
+    "description": "Press the pump to spin water off washed lettuce and herbs, then stop it with the brake button. The basket lifts out of the bowl.",
+    "hashtags": [
+      "oxo",
+      "kitchengadgets",
+      "mealprep"
+    ],
+    "image": ""
+  },
+  {
+    "asin": "B0CTNTFBNX",
+    "category": "Tech Gadgets",
+    "title": "JBL Go 4 Portable Bluetooth Speaker",
+    "hook": "Pocket-size sound that can get wet",
+    "description": "A small Bluetooth speaker rated IP67 for water and dust resistance. JBL lists up to 7 hours of playtime per charge.",
+    "hashtags": [
+      "jbl",
+      "bluetoothspeaker",
+      "techgadgets"
+    ],
+    "image": ""
+  },
+  {
+    "asin": "B00UIVIXVO",
+    "category": "Home & Kitchen",
+    "title": "Etekcity Food Scale with Bowl",
+    "hook": "Stop guessing your portions",
+    "description": "A digital kitchen scale with a removable bowl that reads in grams and ounces. It also has a timer and a temperature readout.",
+    "hashtags": [
+      "foodscale",
+      "mealprep",
+      "baking"
+    ],
+    "image": ""
   }
 ]
