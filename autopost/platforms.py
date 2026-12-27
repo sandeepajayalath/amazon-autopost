@@ -110,6 +110,13 @@ def post_instagram(caption, image_url, cfg):
         if status in ("ERROR", "EXPIRED"):
             raise RuntimeError(f"Instagram processing ended with {status}")
         time.sleep(3)
-    data = _call("POST", _graph(cfg, f"{ig}/media_publish"), "Instagram publish",
-                 data={"creation_id": container, "access_token": token})
-    return data.get("id")
+    # Instagram can answer "media is not ready" (code 9007) even after FINISHED: wait and retry.
+    for attempt in range(6):
+        try:
+            data = _call("POST", _graph(cfg, f"{ig}/media_publish"), "Instagram publish",
+                         data={"creation_id": container, "access_token": token})
+            return data.get("id")
+        except RuntimeError as e:
+            if '"code":9007' not in str(e) or attempt == 5:
+                raise
+            time.sleep(10)
